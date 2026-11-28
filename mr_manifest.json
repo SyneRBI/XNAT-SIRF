@@ -8,7 +8,7 @@
   "command-type": "docker",
   "enabled": true,
   "command-name": "sirf_mr_reco",
-  "command-line": "./recon_stgeorge.sh",
+  "command-line": "./mr_recon.sh",
   "mounts": [
     {
       "name": "raw-in",
